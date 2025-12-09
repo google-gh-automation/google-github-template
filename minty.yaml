@@ -19,3 +19,11 @@ scope:
         ]
     repositories:
       - '*'
+
+  import-settings:
+    rule:
+      if: |-
+        assertion.repository_id == '936200620' &&
+        assertion.workflow_ref.startsWith("google-gh-automation/google-infra-github/.github/workflows/import-settings.yml")
+    repositories:
+      - '*'
